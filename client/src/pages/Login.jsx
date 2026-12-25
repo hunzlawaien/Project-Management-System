@@ -55,6 +55,58 @@ function Login() {
           Log in to continue
         </p>
 
+        {/* Demo Account Credentials */}
+        <div className="mt-5 rounded-xl border border-emerald-200 bg-emerald-50 p-4 dark:border-emerald-900 dark:bg-emerald-950/40">
+          <div className="mb-3 flex items-center gap-2">
+            <span className="flex h-7 w-7 items-center justify-center rounded-full bg-emerald-100 text-emerald-700 dark:bg-emerald-900 dark:text-emerald-300">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="h-4 w-4"
+                aria-hidden="true"
+              >
+                <rect x="3" y="4" width="18" height="16" rx="2" />
+                <path d="M7 9h.01M11 9h6M7 13h10M7 17h6" />
+              </svg>
+            </span>
+
+            <h2 className="text-sm font-semibold text-emerald-900 dark:text-emerald-200">
+              Demo Account Credentials
+            </h2>
+          </div>
+
+          <div className="space-y-2 text-sm">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="text-emerald-800/75 dark:text-emerald-300/75">
+                Email
+              </span>
+
+              <span className="font-medium text-emerald-950 dark:text-emerald-100">
+                ali.raza@cowork.com
+              </span>
+            </div>
+
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="text-emerald-800/75 dark:text-emerald-300/75">
+                Password
+              </span>
+
+              <span className="font-mono font-medium text-emerald-950 dark:text-emerald-100">
+                abcd1234
+              </span>
+            </div>
+          </div>
+
+          <p className="mt-3 text-xs text-emerald-800/70 dark:text-emerald-300/70">
+            Use these details to explore the demo workspace.
+          </p>
+        </div>
+
         {successMessage && (
           <p
             role="status"
